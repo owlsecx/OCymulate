@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OCymulate runtime output
+ocymulate_reports/
+.ocymulate.ini
+*.conf
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

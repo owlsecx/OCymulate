@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Name=OCymulate
+GenericName=C2 Beacon Breach & Attack Simulation
+Comment=Safe purple-team C2 beacon BAS (HTTP/DNS/recon) for detection testing — distinct from OChain host-propagation discovery
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OCymulate; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OAttack;
+StartupNotify=true

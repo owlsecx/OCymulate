@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocymulate"
+version = "1.1"
+description = "Safe purple-team Breach & Attack Simulation — HTTP/DNS beacons, recon, obfuscation and full chain with MITRE ATT&CK coverage"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["bas", "purple-team", "mitre", "attack-simulation", "detection", "c2", "beacon", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+http = ["requests>=2.20"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ocymulate = "ocymulate.__main__:main"
+
+[tool.setuptools]
+packages = ["ocymulate"]
